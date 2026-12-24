@@ -1,0 +1,48 @@
+# Ignore everything unless explicitly approved
+/*
+
+# Project documentation
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/*.md
+
+# RTL source
+!/rtl/
+!/rtl/*.v
+
+# Simulation source
+!/simulation/
+!/simulation/*.v
+!/simulation/*.sh
+
+# Synthesis scripts
+!/synthesis/
+/synthesis/*
+!/synthesis/synth.ys
+
+# Sensitive and generated artifacts
+*.gds
+*.gdsii
+*.oas
+*.odb
+*.def
+*.lef
+*.lib
+*.cdl
+*.cir
+*.spef
+*.sdf
+*.lyrdb
+*.lvsdb
+*.log
+*.zip
+*.tar
+*.gz
+*.vcd
+*.vvp
+*.pdf
+*.key
+*.pem
+.env
+__pycache__/

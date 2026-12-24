@@ -1,0 +1,5 @@
+read_verilog rtl/*.v
+hierarchy -check -top faultguard8_top
+synth -top faultguard8_top
+check
+stat

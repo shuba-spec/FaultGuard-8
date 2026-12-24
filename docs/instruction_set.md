@@ -1,0 +1,1 @@
+High nibble opcode, low nibble operand. 0 NOP; 1 LDI zero-extended immediate; 2 LOAD register; 3 STORE register; 4 ADD; 5 SUB; 6 AND; 7 OR; 8 XOR; 9 NOT; A SHL; B SHR; C JMP; D JZ (accumulator zero); E OUT; F HALT. Register operands 0–3 only; others fault. Arithmetic wraps modulo 256. Shifts by one. Unused operands ignored.
